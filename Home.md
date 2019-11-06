@@ -1,6 +1,6 @@
 ## 常用资源
-go 编码规范 https://github.com/mspromyhaha/uber_go_guide_cn
-MD 规范 https://github.com/fuwensun/Markdown
+go 编码规范 https://github.com/mspromyhaha/uber_go_guide_cn    
+MD 规范 https://github.com/fuwensun/Markdown    
 
 ## goms 项目
 
