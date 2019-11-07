@@ -1,7 +1,8 @@
 ## 常用资源
 go 编码规范 https://github.com/mspromyhaha/uber_go_guide_cn    
 MD 规范 https://github.com/fuwensun/Markdown    
-版本规范 https://blog.csdn.net/wangkeyen/article/details/83413728, https://www.cnblogs.com/lanmiao/articles/2184282.html
+版本规范  https://blog.csdn.net/wangkeyen/article/details/83413728
+         https://www.cnblogs.com/lanmiao/articles/2184282.html
 
 ## goms 项目
 工程 https://github.com/fuwensun/goms/projects/1  
