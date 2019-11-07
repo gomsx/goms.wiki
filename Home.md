@@ -25,4 +25,4 @@ PR   https://github.com/fuwensun/goms/pulls
 - feature/{$username}/{$issue_id}_{$description} - 非版本功能分支,不跟版本一起上线的功能或者不紧急的bugfix,如:feature/somename/#12_fix_xxx.   
 
 修复分支    
-hotfix/{$username}/{$issue_id}_{$description} - 修复紧急线上 bug 的分支,如:hotfix/somename/#12_fix_xxx
+- hotfix/{$username}/{$issue_id}_{$description} - 修复紧急线上 bug 的分支,如:hotfix/somename/#12_fix_xxx
