@@ -27,6 +27,6 @@ PR   https://github.com/fuwensun/goms/pulls
 修复分支    
 - hotfix/{$username}/{$issue_id}_{$description} - 修复紧急线上 bug 的分支,如:hotfix/somename/#12_fix_xxx     
 
-### 版本规划
+### 版本规范
 
 ...
