@@ -22,9 +22,7 @@ PR   https://github.com/fuwensun/goms/pulls
 
 功能分支    
 - feature/{$version}/{$issue_id}_{$description}  - 版本功能分支,某个版本需求,如:feature/versions/#12_add_xxx   
-- feature/{$username}/{$issue_id}_{$description} - 非版本功能分支,不跟版本一起上线的功能或者不紧急的bugfix,如:feature/somename/#12_add_xxx   
+- feature/{$username}/{$issue_id}_{$description} - 非版本功能分支,不跟版本一起上线的功能或者不紧急的bugfix,如:feature/somename/#12_fix_xxx.   
 
-
- 。
-
-
+修复分支    
+hotfix/{$username}/{$issue_id}_{$description} - 修复紧急线上 bug 的分支,如:hotfix/somename/#12_fix_xxx
