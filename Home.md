@@ -10,3 +10,21 @@ MD 规范 https://github.com/fuwensun/Markdown
 工程 https://github.com/fuwensun/goms/projects/1  
 工单 https://github.com/fuwensun/goms/issues   
 PR   https://github.com/fuwensun/goms/pulls   
+
+
+## 总结
+
+分支规范:
+
+集成分支     
+- develop - 总集成分支    
+- feature/versions/{$version} - 版本集成分支, 如: feature/versions/v1.0.0_beta    
+
+功能分支    
+- feature/{$version}/{$issue_id}_{$description}  - 版本功能分支,某个版本需求,如:feature/versions/#12_add_xxx   
+- feature/{$username}/{$issue_id}_{$description} - 非版本功能分支,不跟版本一起上线的功能或者不紧急的bugfix,如:feature/somename/#12_add_xxx   
+
+
+ 。
+
+
