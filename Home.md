@@ -14,7 +14,7 @@ PR   https://github.com/fuwensun/goms/pulls
 
 ## 总结
 
-分支规范:
+### 分支规范
 
 集成分支     
 - develop - 总集成分支    
