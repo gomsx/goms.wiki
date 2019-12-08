@@ -21,7 +21,7 @@ PR   https://github.com/fuwensun/goms/pulls
   总集成分支      
 - feature/versions/{$version}   
   版本集成分支  
-  feature/versions/v1.0.0_beta      
+  如:feature/versions/v1.0.0_beta      
 
 功能分支    
 - feature/{$version}/{$issue_id}_{$description}     
