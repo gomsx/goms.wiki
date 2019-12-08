@@ -45,7 +45,7 @@ PR   https://github.com/fuwensun/goms/pulls
 功能分支        
 - feature/{$username}/{$issue_id}_{$description}    
   功能或者不紧急的bugfix    
-  如:feature/somename/#12_fea_xxx,feature/somename/#12_fix_xxx.   
+  如:feature/somename/#12_fea_xxx 或 feature/somename/#12_fix_xxx.   
 
 修复分支    
 - hotfix/{$username}/{$issue_id}_{$description}    
