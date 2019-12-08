@@ -36,6 +36,22 @@ PR   https://github.com/fuwensun/goms/pulls
   修复紧急线上 bug 的分支    
   如:hotfix/somename/#12_fix_xxx     
 
+### 分支规范(敏捷版)
+
+集成分支     
+- develop   
+  总集成分支      
+    
+功能分支        
+- feature/{$username}/{$issue_id}_{$description}    
+  非版本功能分支,不跟版本一起上线的功能或者不紧急的bugfix    
+  如:feature/somename/#12_fix_xxx.   
+
+修复分支    
+- hotfix/{$username}/{$issue_id}_{$description}    
+  修复紧急线上 bug 的分支    
+  如:hotfix/somename/#12_fix_xxx     
+
 ### 版本规范
 
 ...
