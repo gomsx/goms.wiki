@@ -18,10 +18,10 @@ PR   https://github.com/fuwensun/goms/pulls
 
 集成分支     
 - develop
-  作用:总集成分支    
+  - 作用:总集成分支    
 - feature/versions/{$version}
-  作用:版本集成分支
-  例子:feature/versions/v1.0.0_beta    
+  - 作用:版本集成分支
+  - 例子:feature/versions/v1.0.0_beta    
 
 功能分支    
 - feature/{$version}/{$issue_id}_{$description}  - 版本功能分支,某个版本需求,如:feature/versions/#12_add_xxx   
