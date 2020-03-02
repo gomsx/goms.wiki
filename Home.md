@@ -4,9 +4,9 @@ MD 规范 https://github.com/fuwensun/Markdown
 版本规范(1) https://blog.csdn.net/wangkeyen/article/details/83413728      
 版本规范(2) https://www.cnblogs.com/lanmiao/articles/2184282.html    
 分支规范(1)  https://www.cnblogs.com/kobe1991/p/6944747.html     
-分支规范(2)  https://blog.csdn.net/qq_33858250/article/details/81047883
-发布规范(1)  https://www.cnblogs.com/hrhguanli/p/5066549.html
-发布规划(2)  https://www.zhihu.com/question/21127832
+分支规范(2)  https://blog.csdn.net/qq_33858250/article/details/81047883   
+发布规范(1)  https://www.cnblogs.com/hrhguanli/p/5066549.html   
+发布规划(2)  https://www.zhihu.com/question/21127832    
 
 ## goms 项目
 工程 https://github.com/fuwensun/goms/projects/1  
