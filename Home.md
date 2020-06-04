@@ -37,9 +37,6 @@
 
 - eMicro.  主题微服务框架, 使用 Micro 开发一个微服务.
 
-## Issue management
-
-欢迎提交 bugs 和 feature 报告.
 
 [15]:https://github.com/bilibili/kratos
 [16]:https://github.com/micro/micro
