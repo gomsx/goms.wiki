@@ -29,14 +29,6 @@
 
 - eKratos.  主题微服务框架, 使用 Kratos 开发一个微服务.
 
-## Issue management
-
-欢迎提交 bugs 和 feature 报告.
-
-[15]:https://github.com/bilibili/kratos
-[17]:https://github.com/kubernetes/kubernetes
-[18]:https://github.com/istio/istio
-
 [21]:https://github.com/fuwensun/goms/tree/master/eModule
 [22]:https://github.com/fuwensun/goms/tree/master/eDocker
 [23]:https://github.com/fuwensun/goms/tree/master/eYaml
