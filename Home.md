@@ -1,3 +1,4 @@
+
 - [eDocker][22].  主题应用容器化, docker 是广泛使用的打包应用和依赖的容器.
 
 - [eModule][21].  主题依赖管理, go module 是 go 标准的依赖管理工具.
@@ -16,7 +17,7 @@
 
 - [eRedis][29].  主题缓存数据库, 常用的 Redis.
 
-- [eLog][30].  主题日志, 常用的 Zerolog.
+- [eLog][30].  主题日志, 常用的 zerolog.
 
 - [eTest][31].  主题测试, 覆盖各种类型的测试.
 
@@ -24,15 +25,13 @@
 
 - [eK8s][33].  主题微服务部署, 使用 K8s 部署一组微服务.
 
-    - [namespace][331].
-    - [configmap][332].
-    - [volume][333].
-    - [deployment][334].
-    - [service][335].
-
-- eIstio.  主题微服务部署, 使用 Istio 部署一组微服务.
+- eIstio.  主题微服务治理, 使用 Istio 治理一组微服务.
 
 - eKratos.  主题微服务框架, 使用 Kratos 开发一个微服务.
+
+## Issue management
+
+欢迎提交 bugs 和 feature 报告.
 
 [15]:https://github.com/bilibili/kratos
 [17]:https://github.com/kubernetes/kubernetes
@@ -51,10 +50,3 @@
 [31]:https://github.com/fuwensun/goms/tree/master/eTest
 [32]:https://github.com/fuwensun/goms/tree/master/eApi
 [33]:https://github.com/fuwensun/goms/tree/master/eK8s
-
-
-[331]:https://github.com/fuwensun/goms/tree/master/eK8s/namespace
-[332]:https://github.com/fuwensun/goms/tree/master/eK8s/configmap
-[333]:https://github.com/fuwensun/goms/tree/master/eK8s/volume
-[334]:https://github.com/fuwensun/goms/tree/master/eK8s/deployment
-[335]:https://github.com/fuwensun/goms/tree/master/eK8s/service
